@@ -13,6 +13,8 @@ jobs:
       APP_URLS: |
         https://creditwise-loan-prediction-222.streamlit.app/
         https://snap-class-ai-attendance-marker.streamlit.app/
+        https://lumi-chatbot-222.streamlit.app/
+      
     steps:
       - name: Set up Python
         uses: actions/setup-python@v5
